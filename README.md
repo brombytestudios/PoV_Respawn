@@ -41,7 +41,7 @@ Install with a mod manager (for example Gale), or put the DLL into `BepInEx/plug
 ## Compatibility
 
 - Requires Jötunn. Made for OreMines 1.2.1 and MoreDungeonResets 1.0.0; each part does nothing without its mod.
-- Version 1.0.0 runs on our dedicated server since 2026-12-05, since 2026-12-07 with Path of Valheiman 7.2.1 and, since that evening, 7.3.0. Mines and dungeons were tested in detail with an automated run as host (13 of 13 checks); two players at the same mine at once and logging in right next to a mine are not tested yet.
+- Version 1.0.0 runs on our dedicated server since 2026-12-05, from 2026-12-07 with Path of Valheiman 7.2.1 and 7.3.0 and, since 2026-12-09 (our Version 3.0.0), with 7.5.1. Mines and dungeons were tested in detail with an automated run as host (13 of 13 checks); two players at the same mine at once and logging in right next to a mine are not tested yet.
 
 ## Credits
 
